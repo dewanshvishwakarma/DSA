@@ -5,7 +5,7 @@ import java.util.HashSet;
 
 public class LC1207_unique_number_of_Occurrences {
 
-    public boolean Unique(int[] a){
+    public static boolean Unique(int[] a){
     HashMap<Integer,Integer> map=new HashMap<>();
     HashSet<Integer> set=new HashSet<>();
         int n=a.length;
@@ -19,6 +19,12 @@ public class LC1207_unique_number_of_Occurrences {
             }
         }
         return true;
+    }
+
+    public static void main(String[] args) {
+        int[] a={1,5,5};
+        boolean ans=Unique(a);
+        System.out.println(ans);
     }
 
 }
