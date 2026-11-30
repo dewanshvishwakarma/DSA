@@ -36,5 +36,6 @@ public class LC1657_Two_String_are_close {
         String b="bca";
         boolean ans=closeStrings(a,b);
         System.out.println(ans);
+
     }
 }
