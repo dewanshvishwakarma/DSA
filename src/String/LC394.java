@@ -27,7 +27,6 @@ public class LC394 {
                         currStr.append(c);
                     }
                 }
-
             return currStr.toString();
         }
 
