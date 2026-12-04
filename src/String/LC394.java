@@ -5,7 +5,6 @@ import TREE.LC662_max_bidth_in_binary_tree;
 import java.util.Stack;
 
 public class LC394 {
-    class Solution {
         public String decodeString(String s) {
             Stack<LC662_max_bidth_in_binary_tree.Solution.Pair<StringBuilder, Integer>> stack = new Stack<>(); // (prevStr, repeatCount)
             StringBuilder currStr = new StringBuilder();
@@ -16,7 +15,7 @@ public class LC394 {
                     currNum = currNum * 10 + (c - '0');
                 } else {
                     if (c == '[') {
-                        stack.push(new Pair<>(currStr, currNum));
+                        stack.push(new LC662_max_bidth_in_binary_tree.Solution.Pair<>(currStr, currNum));
                         currStr = new StringBuilder();
                         currNum = 0;
                     } else if (c == ']') {
@@ -31,5 +30,5 @@ public class LC394 {
 
             return currStr.toString();
         }
-    }
+
 }
