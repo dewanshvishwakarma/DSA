@@ -19,7 +19,7 @@ public class LC394 {
                         currStr = new StringBuilder();
                         currNum = 0;
                     } else if (c == ']') {
-                        final Pair<StringBuilder, Integer> pair = stack.pop();
+                        final LC662_max_bidth_in_binary_tree.Solution.Pair<StringBuilder, Integer> pair = stack.pop();
                         final StringBuilder prevStr = pair.getKey();
                         final int n = pair.getValue();
                         currStr = prevStr.append(currStr.toString().repeat(n));
